@@ -1,7 +1,7 @@
 Welcome to the grand-cross.com wiki!
 
 Musician Grandcross is birth on 2000 and then he start create songs on DAW soft.
-At first he bought the Cubasis VST at upgrade issue of CD=ROM.
+At first he bought the Cubasis VST at upgrade issue of CD-ROM.
 So he can create that.
 It is through the Audio interface of Edirol UA-1EX and the MIDI interface Edirol UM-1.
 It was cheep but specify module to create sound on DAW.
@@ -19,6 +19,9 @@ So noise is not ride on sound.
 And he change the DAW soft that is Cakewalk Music creator 5.
 So many tracks is created for .cwp file complete.
 And at 2014.4 he start creation on Sonar studio X3 that can open file as the .cep, 'Couse Sonar is sold by Cakewalk.
+And same time I was buying the audio interface is tascam US-366.
+And then I added the audio interface is behringer UM2.
+Then I was buy Logic Pro X on app store for Mac. 
 And the Cakewalk is on Roland that is joined for tascam and teac.
 So there is send me Sonar professional by no payed on internet.
 
