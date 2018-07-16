@@ -1,4 +1,5 @@
 Welcome to the grand-cross.com wiki!
+![Grandcross album jacket](https://www.grand-cross.com/Github/Cinderella_boy.jpg)
 
 Musician Grandcross is birth on 2000 and then he start create songs on DAW soft.
 At first he bought the Cubasis VST at upgrade issue of CD-ROM.
